@@ -1,9 +1,9 @@
-import AddPost from "../../components/AddPost/AddPost.tsx";
+import AddPostForm from "../../components/AddPostForm/AddPostForm.tsx";
 
 const Add = () => {
     return (
         <div>
-            <AddPost/>
+            <AddPostForm/>
         </div>
     );
 };
